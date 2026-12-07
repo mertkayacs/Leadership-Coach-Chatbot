@@ -35,6 +35,10 @@
 
 Leadership Coach is a Streamlit chatbot that answers leadership questions in Turkish. It searches 281 transcript chunks from 27 interview videos that ship in the repository, using a local multilingual embedding model and cosine similarity. GPT-4o checks whether the best matches fit the question and writes the answer with its sources. When the local content does not fit, the app falls back to a Google search.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/Leadership-Coach-Chatbot/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/Leadership-Coach-Chatbot" alt="Avatars of the people who contributed to Leadership Coach"></a>
+</p>
+
 ---
 
 ## Why Leadership Coach
