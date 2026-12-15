@@ -41,6 +41,14 @@ Leadership Coach is a Streamlit chatbot that answers leadership questions in Tur
 
 ---
 
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Leadership-Coach-Chatbot)**
+
+We need your support to share this work with the world.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Leadership-Coach-Chatbot"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>
+
 ## Why Leadership Coach
 
 The app keeps retrieval small and shows where each answer comes from.
@@ -162,3 +170,7 @@ If Leadership Coach is useful to you, a ⭐ helps other people find it.
 Photos behind the screenshots are credited in [docs/assets/readme/CREDITS.md](docs/assets/readme/CREDITS.md).
 
 [![views](https://hits.sh/github.com/mertkayacs/Leadership-Coach-Chatbot.svg?view=today-total&style=flat-square&label=views&color=6D597A&labelColor=1E2A38)](https://github.com/mertkayacs/Leadership-Coach-Chatbot)
+
+---
+
+<sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Leadership-Coach-Chatbot) and see your company or product here.</sub>
